@@ -2,7 +2,6 @@
 
 ## Project Overview
 This project demonstrates how to create heatmaps using Python libraries such as Pandas, Matplotlib, and Seaborn.
-
 It covers correlation analysis between numerical columns in a DataFrame and the visualization of data using different heatmap customization options.
 
 ## Technologies Used
